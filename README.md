@@ -1,14 +1,359 @@
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_abhishek._.02_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abhishek-samadhiya-734691306?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@ABHISHEK SAMADHIYA) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhisheksamadhiya7@gmail.com) 
+<div align="center">
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=for-the-badge&logo=Apache+Groovy&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abhishek295-max &theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=abhishek295-max &theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek295-max &theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!-- ===================== TOP WAVE ===================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=220&section=header&text=Hi%20There,%20I'm%20Abhishek%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Backend%20Engineer%20crafting%20scalable%20systems&descAlignY=55&descSize=18" width="100%"/>
 
----
-[![](https://visitcount.itsvg.in/api?id=abhishek295-max &icon=0&color=0)](https://visitcount.itsvg.in)
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=80&lines=%E2%98%95+Java+Backend+Engineer;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+System+Design;Building+Scalable%2C+Secure%2C+Cloud-Ready+Backends" alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/🟢_OPEN_TO_WORK-Backend_Engineer_Roles-1e3a8a?style=for-the-badge&labelColor=0f172a"/>
+
+</div>
+
+<br/>
+
+<!-- ===================== ABOUT ME ===================== -->
+## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="32"/> About Me
+
+<table align="center">
+<tr>
+<td width="60%" valign="top">
+
+```yaml
+whoami:
+  role: "Java Backend Developer"
+  focus: "Scalable, secure, well-architected backend systems"
+  currently_learning:
+    - Spring AI
+    - Microservices
+    - Kafka & RabbitMQ
+    - Redis
+  daily_grind: "Solving DSA & sharpening System Design"
+  mission: "Become a Senior Java Backend Engineer 🎯"
+```
+
+</td>
+<td width="40%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+| 💼 | 🌱 | 💻 | 🔥 | 📚 | 🚀 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Java Backend Developer | Learning Spring AI & Messaging Systems | Building Scalable Apps | Clean Architecture Enthusiast | Regular DSA Practice | Exploring Cloud-Native Backend |
+
+</div>
+
+<br/>
+
+<!-- ===================== CONNECT ===================== -->
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32"/> Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-samadhiya-734691306?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek295-max)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksamadhiya7@example.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+
+
+</div>
+
+<br/>
+
+<!-- ===================== TECH STACK ===================== -->
+## 🧰 Backend Tech Stack
+
+<div align="center">
+
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=java,mysql,py" />
+
+<br/><br/>
+
+**Frameworks & ORM**
+<br/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge"/>
+
+<br/><br/>
+
+**Build Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=maven,gradle" />
+
+<br/><br/>
+
+**Databases & Caching**
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" />
+
+<br/><br/>
+
+**Messaging**
+<br/>
+<img src="https://img.shields.io/badge/Apache_Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+
+<br/><br/>
+
+**Cloud & DevOps**
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,linux" />
+
+<br/><br/>
+
+**Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=idea,git,github,postman,swagger" />
+
+</div>
+
+<br/>
+
+<!-- ===================== ROADMAP ===================== -->
+## 🗺️ Currently Learning — Roadmap
+
+<div align="center">
+
+```mermaid
+graph LR
+    A[Spring Security] --> B[JWT]
+    B --> C[Microservices]
+    C --> D[Docker]
+    D --> E[Kubernetes]
+    E --> F[Kafka / RabbitMQ]
+    F --> G[Redis]
+    G --> H[Elasticsearch]
+    H --> I[AWS]
+    I --> J[System Design]
+    J --> K[Design Patterns]
+    K --> L[CI/CD]
+    L --> M[Spring AI]
+
+    style A fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style B fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style C fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style D fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style E fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style F fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style G fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style H fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style I fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style J fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style K fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style L fill:#1e3a8a,stroke:#38BDF8,color:#fff
+    style M fill:#0f172a,stroke:#38BDF8,color:#38BDF8
+```
+
+</div>
+
+<br/>
+
+<!-- ===================== ARCHITECTURE ===================== -->
+## 🏗️ Backend Architecture — How I Build Systems
+
+<div align="center">
+
+```mermaid
+flowchart TD
+    A[👤 Client] --> B[🚪 API Gateway]
+    B --> C[🍃 Spring Boot]
+    C --> D[🔐 Spring Security]
+    D --> E[🎯 Controller Layer]
+    E --> F[⚙️ Service Layer]
+    F --> G[🗄️ Repository Layer]
+    G --> H[🔗 Hibernate / JPA]
+    H --> I[(🐬 MySQL / PostgreSQL)]
+    F --> J[(⚡ Redis Cache)]
+    F --> K[📨 Kafka / RabbitMQ]
+    K --> L[🧩 Microservices]
+    L --> M[🐳 Docker]
+    M --> N[☸️ Kubernetes]
+    N --> O[☁️ AWS Cloud]
+
+    style A fill:#0f172a,stroke:#38BDF8,color:#fff
+    style O fill:#0f172a,stroke:#38BDF8,color:#fff
+```
+
+</div>
+
+<br/>
+
+<!-- ===================== PROJECTS ===================== -->
+## 🚀 Featured Projects
+
+<div align="center">
+<table>
+<tr>
+<td width="50%">
+
+### 🛒 Employee Management System
+Role-based admin system for managing employee records end-to-end.
+
+`JSP` `Servlets` `MySQL` `RBAC` `Admin Panel`
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/employee-management-system)
+
+</td>
+<td width="50%">
+
+### 🏥 Patient Management System
+Full CRUD healthcare records platform with secure auth and a responsive UI.
+
+`CRUD` `Authentication` `Database Integration` `Responsive UI`
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/patient-management-system)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 💬 Team Connect
+Real-time team collaboration & messaging platform built on a JSP/Servlet backend.
+
+`Java Backend` `Team Collaboration` `Secure Auth`
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/team-connect)
+
+</td>
+<td width="50%">
+
+### ☕ Java Mastery
+Deep-dive repository of Core & Advanced Java concepts, from Collections to Spring Boot.
+
+`Core Java` `Multithreading` `JDBC` `Collections` `Spring Boot`
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/java-mastery)
+
+</td>
+</tr>
+</table>
+</div>
+
+<br/>
+
+<!-- ===================== GITHUB ANALYTICS ===================== -->
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38BDF8&icon_color=38BDF8&text_color=e2e8f0&count_private=true" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0f172a&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="49%"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38BDF8&text_color=e2e8f0" width="45%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38BDF8&line=38BDF8&point=e2e8f0" width="53%"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8" width="90%"/>
+
+<br/><br/>
+
+<img src="https://profile-counter.glitch.me/YOUR_GITHUB_USERNAME/count.svg" alt="Profile Views"/>
+
+</div>
+
+<!-- Contribution snake — enable via the GitHub Action in .github/workflows/snake.yml -->
+<div align="center">
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="90%"/>
+</div>
+
+<br/>
+
+<!-- ===================== JAVA ROADMAP ===================== -->
+## 📈 Java Backend Learning Path
+
+<div align="center">
+
+```mermaid
+flowchart LR
+    A[Java Core] --> B[OOP]
+    B --> C[Collections]
+    C --> D[Exception Handling]
+    D --> E[Multithreading]
+    E --> F[JDBC]
+    F --> G[Servlets]
+    G --> H[Spring Core]
+    H --> I[Spring Boot]
+    I --> J[Hibernate]
+    J --> K[REST APIs]
+    K --> L[Spring Security]
+    L --> M[JWT]
+    M --> N[Redis]
+    N --> O[RabbitMQ]
+    O --> P[Kafka]
+    P --> Q[Microservices]
+    Q --> R[Docker]
+    R --> S[Kubernetes]
+    S --> T[Spring AI]
+    T --> U[AWS]
+    U --> V[System Design]
+    V --> W[⚡ High-Performance Backend Engineer]
+
+    style W fill:#0f172a,stroke:#38BDF8,color:#38BDF8
+```
+
+</div>
+
+<br/>
+
+<!-- ===================== EXTRAS ===================== -->
+## ✨ Extras
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🏆 Achievements
+- Solved 300+ DSA problems across platforms
+- Built 4+ production-style full-stack Java applications
+- Consistent open-source contributor
+
+### 🎯 Current Focus
+Deepening Microservices architecture, event-driven systems with Kafka/RabbitMQ, and hands-on Spring AI.
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Fun Fact
+I enjoy refactoring messy code as much as writing new features — clean architecture is a personal obsession.
+
+### ☕ Support Me
+[![BuyMeACoffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/YOUR_USERNAME)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+> *"Clean code always looks like it was written by someone who cares."* — Robert C. Martin
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=120&section=footer"/>
+
+**Thanks for stopping by — let's build something scalable together! 🚀**
+
+</div>

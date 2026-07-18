@@ -1,17 +1,22 @@
 <div align="center">
 
 <!-- ===================== TOP WAVE ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=220&section=header&text=Hi%20There,%20I'm%20Abhishek%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Backend%20Engineer%20crafting%20scalable%20systems&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:1e3a8a,50:38BDF8,75:1e3a8a,100:0f172a&height=250&section=header&text=Hi%20There,%20I'm%20Abhishek%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Backend%20Engineer%20crafting%20scalable%2C%20secure%20systems&descAlignY=55&descSize=18" width="100%"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=80&lines=%E2%98%95+Java+Backend+Engineer;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+System+Design;Building+Scalable%2C+Secure%2C+Cloud-Ready+Backends" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&random=false&width=800&height=80&lines=%E2%98%95+Java+Backend+Engineer;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+System+Design;Building+Scalable%2C+Secure%2C+Cloud-Ready+Backends;Turning+Coffee+%E2%98%95+into+Clean+Code" alt="Typing SVG"/>
 </a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/🟢_OPEN_TO_WORK-Backend_Engineer_Roles-1e3a8a?style=for-the-badge&labelColor=0f172a"/>
+<img src="https://komarev.com/ghpvc/?username=abhishek295-max&label=Profile%20Views&color=38bdf8&style=for-the-badge&labelColor=0f172a"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/🟢_OPEN_TO_WORK-Backend_Engineer_Roles-1e3a8a?style=for-the-badge&labelColor=0f172a"/>
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=38BDF8&height=3&section=header&width=100%"/>
 
 </div>
 
@@ -59,11 +64,10 @@ whoami:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-samadhiya-734691306?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-samadhiya-734691306)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek295-max)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksamadhiya7@example.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
-
 
 </div>
 
@@ -130,6 +134,7 @@ whoami:
 <div align="center">
 
 ```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'primaryColor':'#1e3a8a','primaryTextColor':'#fff','primaryBorderColor':'#38BDF8','lineColor':'#38BDF8','background':'#0f172a'}}}%%
 graph LR
     A[Spring Security] --> B[JWT]
     B --> C[Microservices]
@@ -142,21 +147,9 @@ graph LR
     I --> J[System Design]
     J --> K[Design Patterns]
     K --> L[CI/CD]
-    L --> M[Spring AI]
+    L --> M((Spring AI))
 
-    style A fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style B fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style C fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style D fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style E fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style F fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style G fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style H fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style I fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style J fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style K fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style L fill:#1e3a8a,stroke:#38BDF8,color:#fff
-    style M fill:#0f172a,stroke:#38BDF8,color:#38BDF8
+    style M fill:#0f172a,stroke:#38BDF8,color:#38BDF8,stroke-width:3px
 ```
 
 </div>
@@ -169,6 +162,7 @@ graph LR
 <div align="center">
 
 ```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'primaryColor':'#1e3a8a','primaryTextColor':'#fff','primaryBorderColor':'#38BDF8','lineColor':'#38BDF8','background':'#0f172a'}}}%%
 flowchart TD
     A[👤 Client] --> B[🚪 API Gateway]
     B --> C[🍃 Spring Boot]
@@ -185,8 +179,8 @@ flowchart TD
     M --> N[☸️ Kubernetes]
     N --> O[☁️ AWS Cloud]
 
-    style A fill:#0f172a,stroke:#38BDF8,color:#fff
-    style O fill:#0f172a,stroke:#38BDF8,color:#fff
+    style A fill:#0f172a,stroke:#38BDF8,color:#fff,stroke-width:2px
+    style O fill:#0f172a,stroke:#38BDF8,color:#fff,stroke-width:2px
 ```
 
 </div>
@@ -197,52 +191,57 @@ flowchart TD
 ## 🚀 Featured Projects
 
 <div align="center">
+
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🛒 Employee Management System
 Role-based admin system for managing employee records end-to-end.
 
 `JSP` `Servlets` `MySQL` `RBAC` `Admin Panel`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/employee-management-system)
+[![Live Demo](https://img.shields.io/badge/🔴_LIVE_DEMO-38BDF8?style=for-the-badge&logoColor=white)](https://employeemanagementsystem-ldw0.onrender.com)
+[![Repo](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek295-max/employee-management-system)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🏥 Patient Management System
 Full CRUD healthcare records platform with secure auth and a responsive UI.
 
 `CRUD` `Authentication` `Database Integration` `Responsive UI`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/patient-management-system)
+[![Live Demo](https://img.shields.io/badge/🔴_LIVE_DEMO-38BDF8?style=for-the-badge&logoColor=white)](https://patient-management-system-1hwo.onrender.com)
+[![Repo](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek295-max/patient-management-system)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💬 Team Connect
-Real-time team collaboration & messaging platform built on a JSP/Servlet backend.
+Real-time team collaboration & messaging platform built on a JSP/Servlet backend with WebSockets.
 
-`Java Backend` `Team Collaboration` `Secure Auth`
+`Java Backend` `WebSockets` `MySQL` `Docker` `Secure Auth`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/team-connect)
+[![Live Demo](https://img.shields.io/badge/🔴_LIVE_DEMO-38BDF8?style=for-the-badge&logoColor=white)](https://team-connect-dvlp.onrender.com)
+[![Repo](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek295-max/team-connect)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ☕ Java Mastery
 Deep-dive repository of Core & Advanced Java concepts, from Collections to Spring Boot.
 
 `Core Java` `Multithreading` `JDBC` `Collections` `Spring Boot`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/java-mastery)
+[![Repo](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek295-max/java-mastery)
 
 </td>
 </tr>
 </table>
+
 </div>
 
 <br/>
@@ -252,27 +251,23 @@ Deep-dive repository of Core & Advanced Java concepts, from Collections to Sprin
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38BDF8&icon_color=38BDF8&text_color=e2e8f0&count_private=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0f172a&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=abhishek295-max&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38BDF8&icon_color=38BDF8&text_color=e2e8f0&count_private=true" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishek295-max&theme=tokyonight&hide_border=true&background=0f172a&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38BDF8&text_color=e2e8f0" width="45%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38BDF8&line=38BDF8&point=e2e8f0" width="53%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek295-max&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38BDF8&text_color=e2e8f0" width="45%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek295-max&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38BDF8&line=38BDF8&point=e2e8f0" width="53%"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8" width="90%"/>
-
-<br/><br/>
-
-<img src="https://profile-counter.glitch.me/YOUR_GITHUB_USERNAME/count.svg" alt="Profile Views"/>
+<img src="https://github-profile-trophy.vercel.app/?username=abhishek295-max&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8" width="90%"/>
 
 </div>
 
 <!-- Contribution snake — enable via the GitHub Action in .github/workflows/snake.yml -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="90%"/>
+<img src="https://raw.githubusercontent.com/abhishek295-max/abhishek295-max/output/github-contribution-grid-snake-dark.svg" width="90%"/>
 </div>
 
 <br/>
@@ -283,31 +278,16 @@ Deep-dive repository of Core & Advanced Java concepts, from Collections to Sprin
 <div align="center">
 
 ```mermaid
+%%{init: {'theme':'base', 'themeVariables': {'primaryColor':'#1e3a8a','primaryTextColor':'#fff','primaryBorderColor':'#38BDF8','lineColor':'#38BDF8','background':'#0f172a'}}}%%
 flowchart LR
-    A[Java Core] --> B[OOP]
-    B --> C[Collections]
-    C --> D[Exception Handling]
-    D --> E[Multithreading]
-    E --> F[JDBC]
-    F --> G[Servlets]
-    G --> H[Spring Core]
-    H --> I[Spring Boot]
-    I --> J[Hibernate]
-    J --> K[REST APIs]
-    K --> L[Spring Security]
-    L --> M[JWT]
-    M --> N[Redis]
-    N --> O[RabbitMQ]
-    O --> P[Kafka]
-    P --> Q[Microservices]
-    Q --> R[Docker]
-    R --> S[Kubernetes]
-    S --> T[Spring AI]
-    T --> U[AWS]
-    U --> V[System Design]
-    V --> W[⚡ High-Performance Backend Engineer]
+    A[Java Core] --> B[OOP] --> C[Collections] --> D[Exception Handling]
+    D --> E[Multithreading] --> F[JDBC] --> G[Servlets] --> H[Spring Core]
+    H --> I[Spring Boot] --> J[Hibernate] --> K[REST APIs] --> L[Spring Security]
+    L --> M[JWT] --> N[Redis] --> O[RabbitMQ] --> P[Kafka]
+    P --> Q[Microservices] --> R[Docker] --> S[Kubernetes] --> T[Spring AI]
+    T --> U[AWS] --> V[System Design] --> W((⚡ High-Performance<br/>Backend Engineer))
 
-    style W fill:#0f172a,stroke:#38BDF8,color:#38BDF8
+    style W fill:#0f172a,stroke:#38BDF8,color:#38BDF8,stroke-width:3px
 ```
 
 </div>
@@ -323,7 +303,7 @@ flowchart LR
 
 ### 🏆 Achievements
 - Solved 300+ DSA problems across platforms
-- Built 4+ production-style full-stack Java applications
+- Shipped 3 live full-stack Java applications (Employee Management, Patient Management, Team Connect)
 - Consistent open-source contributor
 
 ### 🎯 Current Focus
@@ -352,7 +332,7 @@ I enjoy refactoring messy code as much as writing new features — clean archite
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:1e3a8a,50:38BDF8,75:1e3a8a,100:0f172a&height=150&section=footer"/>
 
 **Thanks for stopping by — let's build something scalable together! 🚀**
 

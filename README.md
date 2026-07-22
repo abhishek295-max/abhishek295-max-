@@ -315,8 +315,6 @@ Deepening Microservices architecture, event-driven systems with Kafka/RabbitMQ, 
 ### ⚡ Fun Fact
 I enjoy refactoring messy code as much as writing new features — clean architecture is a personal obsession.
 
-### ☕ Support Me
-[![BuyMeACoffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/YOUR_USERNAME)
 
 </td>
 </tr>
